@@ -30,6 +30,11 @@ The application connects to a **Digital_Library** SQL Server database (designed 
 
 ---
 
+## Database Diagram
+<img width="1147" height="762" alt="image" src="https://github.com/user-attachments/assets/41aa5565-e76b-41ce-9954-707d90edce22" />
+
+---
+
 ## Validation & data integrity checks
 
 When adding/updating borrowings, the app includes basic real-world constraints:
@@ -102,6 +107,13 @@ This project helped me move beyond theoretical database modeling and understand 
    string connectionString = @"Server=YOUR_SERVER\SQLEXPRESS;Database=Digital_Library;Integrated Security=true;TrustServerCertificate=true;";
    ```
 4. Run the project from Visual Studio
+
+---
+
+## Digital Library Form
+
+<img width="1475" height="702" alt="image" src="https://github.com/user-attachments/assets/f52a3162-6cb4-45df-9f62-b427eeab29e3" />
+
 
 ---
 
